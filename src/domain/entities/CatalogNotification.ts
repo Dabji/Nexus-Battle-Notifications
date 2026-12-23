@@ -127,7 +127,7 @@ export class CatalogNotification {
 
     const playerId = params.playerId ?? null
 
-    if (playerId !== null && playerId.trim().length === 0) {
+    if (playerId?.trim().length === 0) {
       throw new DomainError('playerId no puede ser una cadena vacía.')
     }
 
