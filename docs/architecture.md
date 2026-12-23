@@ -1,6 +1,6 @@
 # Arquitectura de Nexus-Battle-Notifications
 
-Documento técnico del servicio. La arquitectura del sistema completo, los ADR y los diagramas viven en [Nexus-Battle-Infrastructure](https://github.com/Nexus-Battle-VI/Nexus-Battle-Infrastructure).
+Documento técnico del servicio. La arquitectura del sistema completo, los ADR y los diagramas viven en [Nexus-Battle-Infrastructure](https://github.com/Dabji/Nexus-Battle-Infrastructure).
 
 ## Bounded context
 
@@ -241,7 +241,7 @@ activa con `CATALOG_QUEUE_DRIVER=sqs` -independiente de `QUEUE_DRIVER`, ver
 
 Los cuatro eventos de ciclo de vida (`suspended`/`reactivated`/
 `inventory.adjusted`/`premium.configured`) ya tienen decisión de transporte:
-**ADR-018 (Infrastructure) está `Accepted`** ([Management #314](https://github.com/Nexus-Battle-VI/Nexus-Battle-Management/issues/314)),
+**ADR-018 (Infrastructure) está `Accepted`** ([Management #314](https://github.com/Dabji/Nexus-Battle-Management/issues/314)),
 y su cola compartida -con DLQ propia, distinta de la de `created` y de la
 general- ya está **provisionada como código Terraform**
 (`infra/modules/catalog_lifecycle_events_queue`, Infrastructure#95); todavía
