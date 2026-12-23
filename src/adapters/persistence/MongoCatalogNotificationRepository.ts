@@ -69,14 +69,17 @@ export class MongoCatalogNotificationRepository implements CatalogNotificationRe
     await this.collection.createIndex(
       { playerId: 1, readStatus: 1, implementedAt: 1 },
       { name: 'player_pending_by_date' },
+      undefined,
     )
     await this.collection.createIndex(
       { audience: 1, createdAt: 1 },
       { name: 'global_by_created_at' },
+      undefined,
     )
     await this.collection.createIndex(
       { sourceEventId: 1, sourceEventType: 1 },
       { name: 'source_event_lookup' },
+      undefined,
     )
   }
 

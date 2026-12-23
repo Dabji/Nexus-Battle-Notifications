@@ -48,7 +48,11 @@ export class MongoBannerRepository implements BannerRepositoryPort {
   }
 
   async ensureIndexes(): Promise<void> {
-    await this.collection.createIndex({ publishAt: 1, expiresAt: 1 }, { name: 'validity_window' })
+    await this.collection.createIndex(
+      { publishAt: 1, expiresAt: 1 },
+      { name: 'validity_window' },
+      undefined,
+    )
   }
 
   async save(entry: BannerEntry): Promise<void> {

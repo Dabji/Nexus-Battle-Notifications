@@ -28,6 +28,7 @@ export class MongoPurchaseInbox implements PurchaseInboxPort {
     await this.entries.createIndex(
       { orderId: 1 },
       { unique: true, name: 'one_confirmation_per_order' },
+      undefined,
     )
   }
 
