@@ -23,6 +23,7 @@ export class MongoGlobalNotificationReceiptRepository implements GlobalNotificat
     await this.collection.createIndex(
       { playerId: 1, notificationId: 1 },
       { unique: true, name: 'one_receipt_per_player_notification' },
+      undefined,
     )
   }
 
