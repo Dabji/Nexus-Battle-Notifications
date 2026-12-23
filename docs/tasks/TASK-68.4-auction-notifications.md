@@ -1,7 +1,7 @@
 # TASK 68.4 — Recepción y generación de notificaciones
 
 Historia: HU-68 — Lista de seguimiento de subastas.  
-Referencia: `Refs Nexus-Battle-VI/Nexus-Battle-Management#53`.
+Referencia: `Refs Dabji/Nexus-Battle-Management#53`.
 
 ## Resultado funcional
 
@@ -69,4 +69,4 @@ Todas las métricas superan RNF-16 (80 %).
 - Servidor HTTP y prueba de integración para el endpoint firmado.
 
 Commit: `feat(notifications): handle auction watchlist events #TASK-68.4`.  
-PR: https://github.com/Nexus-Battle-VI/Nexus-Battle-Notifications/pull/35
+PR: https://github.com/Dabji/Nexus-Battle-Notifications/pull/35
