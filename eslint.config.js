@@ -36,6 +36,9 @@ export default defineConfig([
         { allowExpressions: false, allowTypedFunctionExpressions: true },
       ],
       'no-console': 'error',
+      // Las clases DTO se usan como forma de los datos y se devuelven objetos literales
+      // compatibles; exigir instancias creadas con 'new' no aporta nada aqui.
+      '@typescript-eslint/no-unsafe-class-instance-assignment': 'off',
     },
   },
 

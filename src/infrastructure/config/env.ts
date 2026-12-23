@@ -414,11 +414,7 @@ export const loadConfig = (env: RawEnv): AppConfig => {
       )
     }
 
-    if (
-      port === healthPort ||
-      (ingestEnabled && port === ingestPort) ||
-      (purchase !== null && port === purchase.port)
-    ) {
+    if (port === healthPort || (ingestEnabled && port === ingestPort) || port === purchase?.port) {
       throw new ConfigurationError(
         'CATALOG_NOTIFICATIONS_HTTP_PORT debe ser distinto de los otros puertos.',
       )
@@ -493,7 +489,7 @@ export const loadConfig = (env: RawEnv): AppConfig => {
       if (
         outbidPort === healthPort ||
         (ingestEnabled && outbidPort === ingestPort) ||
-        (purchase !== null && outbidPort === purchase.port) ||
+        outbidPort === purchase?.port ||
         outbidPort === port
       ) {
         throw new ConfigurationError(
